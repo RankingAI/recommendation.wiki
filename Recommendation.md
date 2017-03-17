@@ -1,5 +1,5 @@
 **Features**
-*distributed service
+* distributed service
 
 
 **Description** for source files
